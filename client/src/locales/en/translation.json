@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Home", "products": "Products", "suppliers": "Suppliers",
+    "tradeTools": "Trade Tools", "logistics": "Logistics",
+    "signIn": "Sign In", "joinFree": "Join Free",
+    "buyerDash": "Buyer Dashboard", "supplierDash": "Supplier Dashboard",
+    "admin": "Admin Panel", "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Phase 1 Live — China ↔ Bangladesh",
+    "title": "Global B2B Import & Export Marketplace",
+    "subtitle": "Connect with verified manufacturers, suppliers & wholesalers across 40+ countries. Built for scale from day one.",
+    "startBuying": "Start Buying",
+    "sellOnMeiHua": "Sell on MeiHua"
+  },
+  "search": {
+    "placeholder": "Search products, suppliers, HS codes…",
+    "button": "Search",
+    "allCategories": "All Categories"
+  },
+  "product": {
+    "moq": "MOQ",
+    "sendRFQ": "Send RFQ",
+    "chat": "Chat",
+    "viewDetails": "View Details",
+    "addToFav": "Add to Favourites",
+    "unitPrice": "/ unit",
+    "supplier": "Supplier",
+    "origin": "Origin",
+    "incoterms": "Incoterms",
+    "leadTime": "Lead Time",
+    "hsCode": "HS Code",
+    "specifications": "Specifications",
+    "tradeAssurance": "Trade Assurance",
+    "certifications": "Certifications"
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "company": "Company Name",
+    "country": "Country",
+    "phone": "Phone Number",
+    "register": "Create Account",
+    "login": "Sign In",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "buyerRegister": "Register as Buyer",
+    "supplierRegister": "Register as Supplier"
+  },
+  "rfq": {
+    "title": "Request for Quotation",
+    "createRFQ": "Create RFQ",
+    "productName": "Product / Item Name",
+    "quantity": "Quantity",
+    "targetPrice": "Target Price (USD)",
+    "description": "Description & Specifications",
+    "submit": "Submit RFQ",
+    "status": {
+      "open": "Open", "quoted": "Quoted", "closed": "Closed",
+      "converted": "Converted to Order", "cancelled": "Cancelled"
+    }
+  },
+  "order": {
+    "orderNumber": "Order Number",
+    "status": {
+      "pending": "Pending Payment", "confirmed": "Confirmed",
+      "production": "In Production", "shipped": "Shipped",
+      "in_transit": "In Transit", "customs": "At Customs",
+      "delivered": "Delivered", "disputed": "Disputed", "cancelled": "Cancelled"
+    },
+    "trackOrder": "Track Order",
+    "confirmDelivery": "Confirm Delivery",
+    "openDispute": "Open Dispute"
+  },
+  "supplier": {
+    "verified": "Verified Supplier",
+    "gold": "Gold Supplier",
+    "tradeAssurance": "Trade Assurance",
+    "responseRate": "Response Rate",
+    "onTime": "On-time Delivery",
+    "yearsOnPlatform": "Years on Platform",
+    "viewProfile": "View Profile",
+    "contactSupplier": "Contact Supplier"
+  },
+  "trade": {
+    "hsLookup": "HS Code Lookup",
+    "dutyCalc": "Duty Calculator",
+    "importCost": "Import Cost Calculator",
+    "incoterms": "Incoterms Guide",
+    "currency": "Currency Converter"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "noResults": "No results found",
+    "viewAll": "View All",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+    "results": "results",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "apply": "Apply"
+  }
+}

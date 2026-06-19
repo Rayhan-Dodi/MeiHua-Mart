@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "首页", "products": "产品", "suppliers": "供应商",
+    "tradeTools": "贸易工具", "logistics": "物流",
+    "signIn": "登录", "joinFree": "免费注册",
+    "buyerDash": "买家控制台", "supplierDash": "供应商控制台",
+    "admin": "管理后台", "logout": "退出"
+  },
+  "hero": {
+    "badge": "第一阶段上线 — 中国 ↔ 孟加拉国",
+    "title": "全球B2B进出口贸易平台",
+    "subtitle": "连接40+国家的认证制造商、供应商和批发商。从第一天起就为全球规模而构建。",
+    "startBuying": "开始采购",
+    "sellOnMeiHua": "在美华上销售"
+  },
+  "search": {
+    "placeholder": "搜索产品、供应商、HS编码…",
+    "button": "搜索",
+    "allCategories": "所有类别"
+  },
+  "product": {
+    "moq": "最小起订量",
+    "sendRFQ": "发询价",
+    "chat": "联系",
+    "viewDetails": "查看详情",
+    "unitPrice": "/ 件",
+    "supplier": "供应商",
+    "origin": "产地",
+    "hsCode": "HS编码",
+    "specifications": "规格参数",
+    "tradeAssurance": "贸易保障",
+    "certifications": "认证"
+  },
+  "auth": {
+    "email": "电子邮箱",
+    "password": "密码",
+    "firstName": "名",
+    "lastName": "姓",
+    "company": "公司名称",
+    "country": "国家",
+    "phone": "手机号码",
+    "register": "创建账号",
+    "login": "登录",
+    "forgotPassword": "忘记密码？",
+    "noAccount": "还没有账号？",
+    "hasAccount": "已有账号？",
+    "buyerRegister": "买家注册",
+    "supplierRegister": "供应商注册"
+  },
+  "common": {
+    "loading": "加载中…",
+    "error": "出现错误",
+    "noResults": "未找到结果",
+    "viewAll": "查看全部",
+    "save": "保存",
+    "cancel": "取消",
+    "submit": "提交",
+    "filter": "筛选",
+    "sort": "排序",
+    "clear": "清除",
+    "apply": "应用"
+  }
+}

@@ -1,0 +1,91 @@
+version: '3.9'
+
+services:
+  # ── MongoDB ───────────────────────────────────────────
+  mongo:
+    image: mongo:7.0
+    container_name: meihua_mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: meihua
+      MONGO_INITDB_ROOT_PASSWORD: meihua_secret
+      MONGO_INITDB_DATABASE: meihua-mart
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - meihua_net
+
+  # ── Redis ─────────────────────────────────────────────
+  redis:
+    image: redis:7.2-alpine
+    container_name: meihua_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    command: redis-server --requirepass meihua_redis_secret
+    volumes:
+      - redis_data:/data
+    networks:
+      - meihua_net
+
+  # ── Elasticsearch ─────────────────────────────────────
+  elasticsearch:
+    image: elasticsearch:8.11.0
+    container_name: meihua_es
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+    ports:
+      - "9200:9200"
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+    networks:
+      - meihua_net
+
+  # ── Node.js API Server ────────────────────────────────
+  server:
+    build: ./server
+    container_name: meihua_server
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: development
+      MONGO_URI: mongodb://meihua:meihua_secret@mongo:27017/meihua-mart?authSource=admin
+      REDIS_URL: redis://:meihua_redis_secret@redis:6379
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+    depends_on:
+      - mongo
+      - redis
+      - elasticsearch
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+    networks:
+      - meihua_net
+
+  # ── React Client ──────────────────────────────────────
+  client:
+    build: ./client
+    container_name: meihua_client
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./client:/app
+      - /app/node_modules
+    networks:
+      - meihua_net
+
+volumes:
+  mongo_data:
+  redis_data:
+  es_data:
+
+networks:
+  meihua_net:
+    driver: bridge

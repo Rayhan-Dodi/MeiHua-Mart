@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --red:    #D42B2B;
+    --gold:   #F0B429;
+    --dark:   #0D1117;
+    --dark2:  #161B22;
+    --dark3:  #21262D;
+    --text:   #E6EDF3;
+    --muted:  #8B949E;
+    --border: #30363D;
+    --teal:   #1DB884;
+    --blue:   #378ADD;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply bg-brand-dark text-[#E6EDF3] font-sans antialiased;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar        { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track  { @apply bg-brand-dark2; }
+  ::-webkit-scrollbar-thumb  { @apply bg-border rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+}
+
+@layer components {
+  /* ── Buttons ──────────────────────────────────────────────── */
+  .btn-primary {
+    @apply bg-brand-red hover:bg-brand-red-dark text-white font-semibold
+           px-4 py-2 rounded-lg transition-all duration-150
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-outline {
+    @apply border border-brand-gold text-brand-gold hover:bg-brand-gold
+           hover:text-brand-dark font-semibold px-4 py-2 rounded-lg
+           transition-all duration-150;
+  }
+  .btn-ghost {
+    @apply bg-brand-dark3 hover:bg-[#2D333B] text-[#E6EDF3]
+           border border-border px-4 py-2 rounded-lg
+           transition-all duration-150;
+  }
+  .btn-sm   { @apply px-3 py-1.5 text-sm; }
+  .btn-lg   { @apply px-6 py-3 text-base; }
+
+  /* ── Cards ───────────────────────────────────────────────── */
+  .card {
+    @apply bg-brand-dark2 border border-border rounded-xl p-4;
+  }
+  .card-hover {
+    @apply card transition-all duration-200 hover:border-brand-gold
+           hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/40;
+  }
+
+  /* ── Inputs ──────────────────────────────────────────────── */
+  .input {
+    @apply w-full bg-brand-dark3 border border-border text-[#E6EDF3]
+           rounded-lg px-3 py-2.5 text-sm placeholder:text-muted
+           focus:outline-none focus:border-brand-gold
+           transition-colors duration-150;
+  }
+  .input-error  { @apply border-brand-red focus:border-brand-red; }
+  .label        { @apply block text-sm font-medium text-muted mb-1.5; }
+  .error-msg    { @apply text-xs text-brand-red mt-1; }
+
+  /* ── Badges ──────────────────────────────────────────────── */
+  .badge-gold { @apply bg-[#7B5C00] text-brand-gold text-[9px] font-bold px-1.5 py-0.5 rounded; }
+  .badge-ta   { @apply bg-teal-900/30 text-[#1DB884] border border-teal-700/40 text-[9px] font-bold px-1.5 py-0.5 rounded; }
+  .badge-ver  { @apply bg-blue-900/20 text-[#378ADD] border border-blue-700/40 text-[9px] font-bold px-1.5 py-0.5 rounded; }
+  .badge-new  { @apply bg-red-900/20 text-red-400 border border-red-700/40 text-[9px] font-bold px-1.5 py-0.5 rounded; }
+
+  /* ── Section ─────────────────────────────────────────────── */
+  .section      { @apply py-12 px-4; }
+  .container    { @apply max-w-7xl mx-auto; }
+  .section-title { @apply text-2xl font-bold text-[#E6EDF3]; }
+
+  /* ── Sidebar ─────────────────────────────────────────────── */
+  .sidebar-item {
+    @apply flex items-center justify-between px-3 py-2 rounded-lg
+           text-muted text-sm cursor-pointer transition-colors
+           hover:bg-brand-dark3 hover:text-[#E6EDF3];
+  }
+  .sidebar-item-active {
+    @apply sidebar-item bg-brand-dark3 text-brand-gold font-semibold;
+  }
+
+  /* ── Table ───────────────────────────────────────────────── */
+  .table-wrap { @apply overflow-x-auto rounded-xl border border-border; }
+  .table      { @apply w-full text-sm border-collapse; }
+  .table th   { @apply bg-brand-dark3 text-muted text-xs font-semibold uppercase tracking-wide px-4 py-3 text-left; }
+  .table td   { @apply px-4 py-3 border-t border-border; }
+  .table tr:hover td { @apply bg-brand-dark3/50; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs       { @apply flex gap-1 bg-brand-dark3 rounded-lg p-1; }
+  .tab        { @apply px-4 py-1.5 rounded-md text-sm text-muted cursor-pointer transition-all; }
+  .tab-active { @apply tab bg-brand-dark2 text-[#E6EDF3] font-semibold; }
+
+  /* ── Skeleton ────────────────────────────────────────────── */
+  .skeleton   { @apply bg-brand-dark3 rounded animate-pulse; }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-red to-brand-gold
+           bg-clip-text text-transparent;
+  }
+  .scrollbar-hide { scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}
